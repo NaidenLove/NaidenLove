@@ -136,7 +136,7 @@
 </p>
 
 <p align="center">
-  <a href="https://info.flagcounter.com/kX57">
-    <img src="https://s05.flagcounter.com/count2/kX57/bg_C26BC2/txt_3B1D52/border_714482/columns_4/maxflags_12/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0">
+  <a href="https://info.flagcounter.com/HKGy">
+    <img src="https://s05.flagcounter.com/count2/HKGy/bg_7D2C91/txt_1F1A3B/border_1B0F33/columns_4/maxflags_12/viewers_dudes+in+this+shit/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0">
   </a>
 </p>
