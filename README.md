@@ -134,3 +134,9 @@
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=TU_USUARIO&left_color=444444&right_color=%23941951&left_text=Fans" alt="Fans">
 </p>
+
+<p align="center">
+  <a href="https://info.flagcounter.com/kX57">
+    <img src="https://s05.flagcounter.com/count2/kX57/bg_C26BC2/txt_3B1D52/border_714482/columns_4/maxflags_12/viewers_0/labels_1/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0">
+  </a>
+</p>
