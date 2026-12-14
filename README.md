@@ -19,8 +19,9 @@
 </p>
 <p align="center">
   $\color{#7d419a}{\text{dni everybody /jk, but basic dni criteria, and dni some other things, for example:}}$ <br>
-  $\color{#7d419a}{\text{Forsaken fandom, proshippers, darkshippers, lolicons and WEIRD PEOPLE}}$ <br>
-  $\color{#7d419a}{\text{(and people who are freaky with everyone because I have a handsome boyfriend)}}$
+  $\color{#7d419a}{\text{Forsaken fandom, proshippers, darkshippers, lolicons and WEIRD PEOPLE HELLNAHHH}}$ <br>
+  $\color{#7d419a}{\text{(people who are freaky with everyone because I have a handsome boyfriend)}}$
+  $\color{#7d419a}{\text{larperszzzz of a thing i like, one example: homestuck}}$ <br>
 </p>
 <p align="center">
   <img src="https://i.postimg.cc/5QjxDdDQ/yehhaah.gif" alt="yehhaah">
